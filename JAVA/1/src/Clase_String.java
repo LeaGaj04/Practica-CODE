@@ -45,6 +45,16 @@ public class Clase_String {
 
         //el usar lee las palabras desde el 0 dando a entender que esa el la incial si mi palabra es cero la c sera el 0 y 1 la letra e y asi sucesivamente
 
+        //saber cantidad de letras de un texto
+        System.out.println("Cantidad de letras de mi palabra 1: " + palabra1.length());
+        System.out.println("Cantidad de letras de mi palabra 2: " + palabra2.length());
+
+        //identificar varios carecteres en un texto o palabra comenzando en el primer numero y osea 0 y cuantos muetra con el segundo numero osea 3
+        System.out.println("caracteres desde el 0 al 3 en mi palabra 1: " + palabra1.substring(0,3));
+        System.out.println("Caracteres desde el 0  al 3 en mi palabra 1: " + palabra2.substring(0,3));
+
+
+
 
     }
 }
