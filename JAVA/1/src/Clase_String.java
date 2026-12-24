@@ -1,0 +1,50 @@
+import java.util.Scanner;
+
+public class Clase_String {
+    public static void main(String[] args) {
+        String palabra1, palabra2;
+        Scanner entrada = new Scanner(System.in);
+
+        //ingreso de datos
+        System.out.println("ingrese primera palabra... ");
+        palabra1 = entrada.next();
+        System.out.println("ingrese segunda palabra... ");
+        palabra2 = entrada.next();
+
+        //comparar textos
+        if(palabra1.equals(palabra2)){
+            System.out.println(palabra1 + " es igual a: " + palabra2);
+
+        }else {
+            System.out.println("No son palabras iguales");
+        }
+
+        //comparar textos sin tomar en cuenta mayusculas
+        if(palabra1.equalsIgnoreCase(palabra2)){
+            System.out.println(palabra1 + " es igual a " + palabra2 + "\n"
+                    + " sin tomar en cuenta las mayusculas ");
+        }else {
+            System.out.println(palabra1 + " no es igual a " + palabra2 + "\n"
+                    + "sin tomar en cuenta las mayusculas");
+        }
+
+        //comparar cantidad de caracteres
+        if(palabra1.compareTo(palabra2)==0){
+            System.out.println(palabra1 + " tiene las mismas letras que: " + palabra2);
+        }else {
+            if (palabra1.compareTo(palabra2)>0){
+                System.out.println(palabra1 + " tiene mas letras que: " + palabra2);
+            }else {
+                System.out.println(palabra1 + " tiene menos letras que: " + palabra2);
+            }
+        }
+
+        //saber primera letra de una palabra
+        char caracter = palabra1.charAt(0);
+        System.out.println("primera letra de " + palabra1 + ":" + caracter);
+
+        //el usar lee las palabras desde el 0 dando a entender que esa el la incial si mi palabra es cero la c sera el 0 y 1 la letra e y asi sucesivamente
+
+
+    }
+}
