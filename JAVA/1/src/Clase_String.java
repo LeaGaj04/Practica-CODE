@@ -39,7 +39,7 @@ public class Clase_String {
             }
         }
 
-        //saber primera letra de una palabra
+        //saber posicion letra de una palabra
         char caracter = palabra1.charAt(0);
         System.out.println("primera letra de " + palabra1 + ":" + caracter);
 
@@ -51,10 +51,22 @@ public class Clase_String {
 
         //identificar varios carecteres en un texto o palabra comenzando en el primer numero y osea 0 y cuantos muetra con el segundo numero osea 3
         System.out.println("caracteres desde el 0 al 3 en mi palabra 1: " + palabra1.substring(0,3));
-        System.out.println("Caracteres desde el 0  al 3 en mi palabra 1: " + palabra2.substring(0,3));
+        System.out.println("Caracteres desde el 0  al 3 en mi palabra 1: " + palabra2.substring(1,2));
 
+        //buscar caracteres que coincidan en dos palabras
+        int coincidencia = palabra1.indexOf(palabra2);
+        if(coincidencia==-1){
+            System.out.println(palabra1 + "no contiene ninguna coincidencia: " + palabra2);
 
+        }else {
+            System.out.println(palabra1 + " tiene coincidencia con:  " + palabra2);
+        }
 
+        //llevar a mayusculas
+        System.out.println(palabra1 + " en mayusculas es: " + palabra1.toUpperCase());
+
+        //llevar a minusculas
+        System.out.println(palabra1 + " en minusculas es: " + palabra1.toLowerCase());
 
     }
 }
